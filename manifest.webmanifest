@@ -1,0 +1,16 @@
+{
+  "name": "Capture Correction",
+  "short_name": "Capture",
+  "description": "Office Lens style document capture, crop, deskew, and enhancement.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101418",
+  "theme_color": "#101418",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
